@@ -1,0 +1,1 @@
+These M-Files Dev Tools are designed to help automate repetitive parts of M-Files configuration process.
