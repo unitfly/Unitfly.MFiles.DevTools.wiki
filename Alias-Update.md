@@ -58,18 +58,18 @@ Each of the four configuration parts and their properties are further explained 
 
 Configuration part that defines connection to M-Files vault. Note that the login account used to connect to the vault should have administrative rights in order to be able to change aliases. Following properties are available.
 
-| Property | Type | Required |
-|----------|------|----------|
-| VaultName | string | Yes |
-| LoginType | one of:<br/>`MFiles` <br/>`Windows` | Yes |
-| Domain | string | No |
-| Username | string | No |
-| Password | string | No |
-| ProtocolSequence | string | No |
-| NetworkAddress | string | No |
-| Endpoint | string | No |
-| LocalComputerName | string | No |
-| EncryptedConnection | bool | No |
+| Property | Type | Required | Default Value |
+|----------|------|----------|---------------|
+| VaultName | string | Yes | '' |
+| LoginType | one of:<br/>`MFiles` <br/>`Windows` | Yes | `MFiles` |
+| Domain | string | No | '' |
+| Username | string | No | '' |
+| Password | string | No | '' |
+| Protocol | one of:<br/>`TcpIp` <br/>`LocalProcedureCall` <br/>`Spx` <br/>`Https` | No | `TcpIp` |
+| NetworkAddress | string | No | localhost |
+| Port | int| No | 2266 |
+| LocalComputerName | string | No | '' |
+| EncryptedConnection | bool | No | No |
 
 ### AliasUpdateBehaviour
 
