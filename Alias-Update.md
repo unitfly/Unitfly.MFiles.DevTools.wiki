@@ -60,15 +60,15 @@ Configuration part that defines connection to M-Files vault. Note that the login
 
 | Property | Type | Required | Default Value |
 |----------|------|----------|---------------|
-| VaultName | string | Yes | '' |
+| VaultName | string | Yes | |
 | LoginType | one of:<br/>`MFiles` <br/>`Windows` | Yes | `MFiles` |
-| Domain | string | No | '' |
-| Username | string | No | '' |
-| Password | string | No | '' |
+| Domain | string | No | |
+| Username | string | No | |
+| Password | string | No | |
 | Protocol | one of:<br/>`TcpIp` <br/>`LocalProcedureCall` <br/>`Spx` <br/>`Https` | No | `TcpIp` |
 | NetworkAddress | string | No | localhost |
 | Port | int| No | 2266 |
-| LocalComputerName | string | No | '' |
+| LocalComputerName | string | No | |
 | EncryptedConnection | bool | No | No |
 
 ### AliasUpdateBehaviour
