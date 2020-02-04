@@ -2,16 +2,17 @@ Alias Update enables batch set or update of vault structure items' aliases. Alia
 
 For example, if using PascalCase name transformation, and name template `Class.{ObjectType}.{Class}`, class `Other document` will be assigned alias `Class.Document.OtherDOcument`.
 
-M-Files structure elements that can be updated:
+M-Files structure elements that can be updated this way:
+
+- classes
 - object types
 - value lists
-- classes
+- user groups
+- named access control lists
 - property definitions
 - workflows
 - workflow states
-- workflow state transitions
-- user groups
-- named access control lists
+- workflow transitions
 
 ## Configuration
 
