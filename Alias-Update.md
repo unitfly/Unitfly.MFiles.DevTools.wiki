@@ -17,6 +17,7 @@ M-Files structure elements that can be updated this way:
 ## Configuration
 
 Configuration file defines which aliases will be updated and how. It consists of four main elements:
+
 - [**Vault**](#Vault) defines M-Files connection parameters
 - [**AliasUpdateBehaviour**](#AliasUpdateBehaviour) defines how aliases will be updated for each item: whether any existing alias will be overwritten, or if the new alias will be appended to existing ones, or no alias will be added if any already exist for that item
 - [**AliasTemplates**](#AliasTemplates) defines templates for alias name of each structure item type. These templates support placeholders that are dynamically resolved (optionally transformed) into structure item name.
