@@ -3,14 +3,17 @@ Rename enables batch rename of vault structure items' aliases.
 M-Files structure elements that can be renamed this way are:
 
 - classes
+- class groups
 - object types
 - value lists
+- value list items
 - user groups
 - named access control lists
 - property definitions
 - workflows
 - workflow states
 - workflow transitions
+- views
 
 ## Configuration
 
